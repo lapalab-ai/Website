@@ -24,7 +24,7 @@ const specialties = [
 
 const Specialties = () => {
   return (
-    <section className="py-24 bg-background relative">
+    <section id="especialidades" className="py-24 bg-background relative">
       {/* Subtle gradient accent */}
       <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-primary/50 to-transparent" />
       

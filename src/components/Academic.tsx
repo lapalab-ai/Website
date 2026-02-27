@@ -26,7 +26,7 @@ const highlights = [
 
 const Academic = () => {
   return (
-    <section className="py-24 bg-secondary/30 relative overflow-hidden">
+    <section id="academico" className="py-24 bg-secondary/30 relative overflow-hidden">
       {/* Background accent */}
       <div className="absolute top-1/2 left-0 w-72 h-72 bg-primary/5 rounded-full blur-3xl -translate-y-1/2" />
       <div className="absolute top-1/2 right-0 w-72 h-72 bg-primary/5 rounded-full blur-3xl -translate-y-1/2" />
