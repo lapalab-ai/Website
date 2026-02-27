@@ -27,7 +27,7 @@ const Header = () => {
   const navLinks = [
     { href: "#especialidades", label: "Especialidades" },
     { href: "#academico", label: "Acadêmico" },
-    { href: "#contato", label: "Contato" },
+    { href: "mailto:contato@lapalab.io", label: "Contato" },
   ];
 
   return (
@@ -77,7 +77,7 @@ const Header = () => {
                 asChild
                 className="hidden sm:flex bg-gradient-primary hover:opacity-90 text-white border-0 shadow-lg shadow-primary/20 hover:shadow-xl hover:shadow-primary/30 transition-all duration-300"
               >
-                <a href="#contato">Entre em contato</a>
+                <a href="mailto:contato@lapalab.io">Entre em contato</a>
               </Button>
 
               {/* Mobile menu button */}
@@ -126,7 +126,7 @@ const Header = () => {
                 asChild
                 className="w-full bg-gradient-primary text-white border-0 shadow-lg shadow-primary/20"
               >
-                <a href="#contato" onClick={() => setIsOpen(false)}>
+                <a href="mailto:contato@lapalab.io" onClick={() => setIsOpen(false)}>
                   Entre em contato
                 </a>
               </Button>

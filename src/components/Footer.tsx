@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Linkedin, Github, Mail } from "lucide-react";
+import { Mail } from "lucide-react";
 import logo from "@/assets/lapalab-icon.png";
 
 // PDF da política de privacidade (arquivo em public/politica-privacidade.pdf)
@@ -24,30 +24,14 @@ const Footer = () => {
             <img src={logo} alt="LapaLab" className="h-6" />
           </div>
 
-          {/* Social links */}
-          <div className="flex items-center gap-4">
-            <a
-              href="#"
-              className="w-10 h-10 rounded-lg bg-secondary flex items-center justify-center text-muted-foreground hover:text-primary hover:bg-secondary/80 transition-colors"
-              aria-label="LinkedIn"
-            >
-              <Linkedin className="h-5 w-5" />
-            </a>
-            <a
-              href="#"
-              className="w-10 h-10 rounded-lg bg-secondary flex items-center justify-center text-muted-foreground hover:text-primary hover:bg-secondary/80 transition-colors"
-              aria-label="GitHub"
-            >
-              <Github className="h-5 w-5" />
-            </a>
-            <a
-              href="#"
-              className="w-10 h-10 rounded-lg bg-secondary flex items-center justify-center text-muted-foreground hover:text-primary hover:bg-secondary/80 transition-colors"
-              aria-label="Email"
-            >
-              <Mail className="h-5 w-5" />
-            </a>
-          </div>
+          {/* Email */}
+          <a
+            href="mailto:contato@lapalab.io"
+            className="w-10 h-10 rounded-lg bg-secondary flex items-center justify-center text-muted-foreground hover:text-primary hover:bg-secondary/80 transition-colors"
+            aria-label="Enviar email"
+          >
+            <Mail className="h-5 w-5" />
+          </a>
 
           {/* Copyright e Política de Privacidade */}
           <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4">

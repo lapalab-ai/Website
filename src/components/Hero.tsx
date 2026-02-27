@@ -67,12 +67,14 @@ const Hero = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.9 }}
           >
-            <Button size="lg" className="group bg-gradient-primary hover:opacity-90 glow-soft text-white border-0">
-              Entre em contato
-              <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
+            <Button asChild size="lg" className="group bg-gradient-primary hover:opacity-90 glow-soft text-white border-0">
+              <a href="mailto:contato@lapalab.io" className="inline-flex items-center">
+                Entre em contato
+                <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
+              </a>
             </Button>
-            <Button size="lg" variant="outline" className="border-white/20 hover:bg-white/5 text-white">
-              Conheça nossos projetos
+            <Button asChild size="lg" variant="outline" className="border-white/20 hover:bg-white/5 text-white">
+              <a href="mailto:contato@lapalab.io">Conheça nossos projetos</a>
             </Button>
           </motion.div>
         </motion.div>

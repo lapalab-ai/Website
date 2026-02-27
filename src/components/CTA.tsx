@@ -29,10 +29,12 @@ const CTA = () => {
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="group bg-gradient-primary hover:opacity-90 glow-primary text-base px-8">
-              <Mail className="mr-2 h-5 w-5" />
-              Agendar uma conversa
-              <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
+            <Button asChild size="lg" className="group bg-gradient-primary hover:opacity-90 glow-primary text-base px-8">
+              <a href="mailto:contato@lapalab.io" className="inline-flex items-center">
+                <Mail className="mr-2 h-5 w-5" />
+                Agendar uma conversa
+                <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
+              </a>
             </Button>
           </div>
 
